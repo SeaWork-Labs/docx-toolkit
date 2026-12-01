@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "创建、读取、编辑、排版、审阅、合并、转换和校验 Word DOCX 文档，支持导出为 PDF / Markdown / 纯文本，并通过结构检查与逐页渲染保证交付质量。"
+}
